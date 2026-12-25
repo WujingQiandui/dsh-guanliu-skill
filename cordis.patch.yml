@@ -1,0 +1,6 @@
+# DSH bundle profile patch.
+# Makes the plugin installable and active via:
+#   dsh plugin add github:<owner>/dsh-guanliu-skill
+- insert:
+    - id: guanliu-skill
+      name: "dsh-guanliu-skill"

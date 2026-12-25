@@ -1,0 +1,39 @@
+{
+  "name": "dsh-guanliu-skill",
+  "version": "0.1.0",
+  "description": "Guanliu (观流) observation method skill pack for DeepSeek Harness: how to read feeds/search/comments, judge matrix-account signals, and estimate the real-person ratio in a comment section — including an anonymized 2026-12-24 case study.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    }
+  },
+  "files": [
+    "lib",
+    "skills",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "deepseek",
+    "dsh",
+    "cordis",
+    "plugin",
+    "skill",
+    "observation",
+    "matrix-account",
+    "platform"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-skill": "^0.0.1-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
