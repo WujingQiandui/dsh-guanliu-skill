@@ -6,7 +6,7 @@
 
 一套关于短视频平台「分发」的观察方法：用公开可见的页面，把推荐流、搜索、主页、评论区变成可以比较的记录，再用可复核的判据去读它——哪些账号是矩阵号/带任务号、评论区里的「真人」占多少。
 
-附 2026-12-24 一次节日热点事件的完整案例（983 个账号、950 条评论；已脱敏，只给聚合数字）。
+附 2026-12-24 一次节日热点事件的完整案例（983 个账号、953 条评论；已脱敏，只给聚合数字）。
 
 另外记了**这套东西是怎么被做出来的**：`09_制作观流.md`（五次换阵地、数据模式、设置项从哪来、出过的问题、如果重来）。
 
@@ -14,8 +14,8 @@
 
 这是一个 **DSH 的 skill 插件**（`dsh-guanliu-skill`），装上有一个技能 `guanliu-matrix-watch`。
 
-- 在 DSH 的插件市场（dsh-market）里搜 `guanliu`，或
-- `dsh plugin add github:<owner>/dsh-guanliu-skill`（需要先把这个仓库发布到 GitHub / npm）。
+- 在 DSH 的插件市场（dsh-market）里搜 `guanliu`（收录 PR：awesome-dsh-plugin#26926，合并后可见），或
+- `dsh plugin add github:WujingQiandui/dsh-guanliu-skill`（仓库已公开，npm 未发布；安装需要本机有 git）。
 
 装上后，技能 `guanliu-matrix-watch` 出现在技能的 Skills 列表里。
 
