@@ -1,7 +1,7 @@
 {
   "name": "dsh-guanliu-skill",
   "version": "0.1.0",
-  "description": "Reclaim the right to choose what you see: a Guanliu method skill pack for DeepSeek Harness — compare recommendation, search and profile feeds on one table; read-only, pick-only, no traffic farming. Includes 14 method notes and an anonymized Douyin case study; matrix-account criteria were developed only on political-related Douyin events, calibrated on the same sample rather than independently validated, and were not tested on Bilibili or other domains.",
+  "description": "Reclaim the right to choose what you see: a Guanliu method skill pack for DeepSeek Harness — compare recommendation, search and profile feeds on one table; read-only, pick-only, no traffic farming. Includes 14 method notes and an anonymized Douyin case study; matrix-account criteria were developed only on political-related Douyin events, calibrated on the same sample rather than independently validated; Bilibili had only the ad-density experiment, not matrix judgment; other domains were not tested.",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
