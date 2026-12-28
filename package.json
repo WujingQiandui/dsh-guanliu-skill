@@ -1,7 +1,7 @@
 {
   "name": "dsh-guanliu-skill",
   "version": "0.1.0",
-  "description": "Guanliu (观流) observation method skill pack for DeepSeek Harness: how to read feeds/search/comments, judge matrix-account signals, and estimate the real-person ratio in a comment section — including an anonymized 2026-12-24 case study.",
+  "description": "Reclaim the right to choose what you see: a Guanliu method skill pack for DeepSeek Harness — compare recommendation, search and profile feeds on one table; read-only, pick-only, no traffic farming. Includes 14 method notes and an anonymized case study.",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
